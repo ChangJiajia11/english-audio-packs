@@ -1,0 +1,129 @@
+{
+  "pack": "primer-primary",
+  "name": "启蒙+小学录音包",
+  "total_clips": 10607,
+  "total_bytes": 80965340,
+  "split_by": "language",
+  "note": "GitHub connector cannot push binary >16MiB; bins stored as base64 shards (8MiB binary each). App: download shards in order, base64-decode, concat, verify sha256.",
+  "repo": "https://github.com/ChangJiajia11/english-audio-packs",
+  "parts": [
+    {
+      "id": "primer-primary-en",
+      "name": "启蒙+小学英文录音包",
+      "lang": "en-US",
+      "file": "primer-primary-en.bin",
+      "index_file": "primer-primary-en.index.json",
+      "clips": 5378,
+      "bytes": 37250768,
+      "sha256": "288ccda0410d3eaa2796b982e1776e3665e8d1b5e245bf704e92ac213438a5e3",
+      "by_category": {
+        "word_en": 900,
+        "phrase_en": 955,
+        "example_en_rest": 709,
+        "example_en_first": 750,
+        "article_en": 2064
+      },
+      "encoding": "base64 shards, decode each then concat in order",
+      "shards": [
+        {
+          "file": "primer-primary-en.bin.b64.part-00",
+          "bytes_binary": 8388608,
+          "bytes_b64": 11184812,
+          "sha256_binary": "c2777e8f4fca048846ec909f0b8766e3658e8cb63e2a299f69a3eb473e7e5398",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-en.bin.b64.part-00"
+        },
+        {
+          "file": "primer-primary-en.bin.b64.part-01",
+          "bytes_binary": 8388608,
+          "bytes_b64": 11184812,
+          "sha256_binary": "eae9ae08fd505bc103986131fbac85559f5ba3887d2c6d23711d70ea6b92c0cd",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-en.bin.b64.part-01"
+        },
+        {
+          "file": "primer-primary-en.bin.b64.part-02",
+          "bytes_binary": 8388608,
+          "bytes_b64": 11184812,
+          "sha256_binary": "b59a4ebe964f171a9c712e8f4e9cc91b1cc3a07efaafdeeae15c6a1a8b879c66",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-en.bin.b64.part-02"
+        },
+        {
+          "file": "primer-primary-en.bin.b64.part-03",
+          "bytes_binary": 8388608,
+          "bytes_b64": 11184812,
+          "sha256_binary": "35eae7af785cf16ad491e9f8ba4a3847328e106368c7dd712c18365847f6928f",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-en.bin.b64.part-03"
+        },
+        {
+          "file": "primer-primary-en.bin.b64.part-04",
+          "bytes_binary": 3696336,
+          "bytes_b64": 4928448,
+          "sha256_binary": "4c146c7558df5268ec9abbbc34d357d07728619a10f0aac5c1dd7b53c3879ef4",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-en.bin.b64.part-04"
+        }
+      ],
+      "index_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-en.index.json"
+    },
+    {
+      "id": "primer-primary-zh",
+      "name": "启蒙+小学中文录音包",
+      "lang": "zh-CN",
+      "file": "primer-primary-zh.bin",
+      "index_file": "primer-primary-zh.index.json",
+      "clips": 5229,
+      "bytes": 43714572,
+      "sha256": "b4aa7e3d1094deb69ddd6a97c38aa59f4ca17cc520fd41fb2a3f6c5e05fc90ec",
+      "by_category": {
+        "example_zh": 1429,
+        "word_zh": 890,
+        "article_zh": 1982,
+        "phrase_zh": 928
+      },
+      "encoding": "base64 shards, decode each then concat in order",
+      "shards": [
+        {
+          "file": "primer-primary-zh.bin.b64.part-00",
+          "bytes_binary": 8388608,
+          "bytes_b64": 11184812,
+          "sha256_binary": "2bc1a507d1abe24bed4e3c88860ed24a0bb8b9a5c002e595b6871199225f2f93",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-zh.bin.b64.part-00"
+        },
+        {
+          "file": "primer-primary-zh.bin.b64.part-01",
+          "bytes_binary": 8388608,
+          "bytes_b64": 11184812,
+          "sha256_binary": "bc09cc87f228ca0ea67561da0018ecd4a4254483c60f2e79f2f2af6c5b64b2fa",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-zh.bin.b64.part-01"
+        },
+        {
+          "file": "primer-primary-zh.bin.b64.part-02",
+          "bytes_binary": 8388608,
+          "bytes_b64": 11184812,
+          "sha256_binary": "e6b9d33e6133acdc47e60ca607c9299ba5f5efacdf375436ce27966314724981",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-zh.bin.b64.part-02"
+        },
+        {
+          "file": "primer-primary-zh.bin.b64.part-03",
+          "bytes_binary": 8388608,
+          "bytes_b64": 11184812,
+          "sha256_binary": "897e061d8d40776b5c3b9b5dbfe1d8e278dda4eebe760d4cff9fe6598ca7493e",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-zh.bin.b64.part-03"
+        },
+        {
+          "file": "primer-primary-zh.bin.b64.part-04",
+          "bytes_binary": 8388608,
+          "bytes_b64": 11184812,
+          "sha256_binary": "05c36f8eeb60ac52521800d5896c7bd963406b57b9a7bffc4f8d6108ec0237d2",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-zh.bin.b64.part-04"
+        },
+        {
+          "file": "primer-primary-zh.bin.b64.part-05",
+          "bytes_binary": 1771532,
+          "bytes_b64": 2362044,
+          "sha256_binary": "999ec00e89563068bbd72a26c277ddf058feedc14ba567b3a87c05c6f5d36e51",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-zh.bin.b64.part-05"
+        }
+      ],
+      "index_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-zh.index.json"
+    }
+  ]
+}
