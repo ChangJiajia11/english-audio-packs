@@ -4,7 +4,7 @@
   "total_clips": 10607,
   "total_bytes": 80965340,
   "split_by": "language",
-  "note": "GitHub connector cannot push binary >16MiB; bins stored as base64 shards (8MiB binary each). App: download shards in order, base64-decode, concat, verify sha256.",
+  "note": "Bins stored as base64 shards (1MiB binary each) due to connector request limit. App: download shards in order, base64-decode, concat, verify sha256.",
   "repo": "https://github.com/ChangJiajia11/english-audio-packs",
   "parts": [
     {
@@ -27,38 +27,255 @@
       "shards": [
         {
           "file": "primer-primary-en.bin.b64.part-00",
-          "bytes_binary": 8388608,
-          "bytes_b64": 11184812,
-          "sha256_binary": "c2777e8f4fca048846ec909f0b8766e3658e8cb63e2a299f69a3eb473e7e5398",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "3ddea8499ac81bf27172c7fd5adc62c92cf00006d9c2e9472792bfc44fed4229",
           "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-en.bin.b64.part-00"
         },
         {
           "file": "primer-primary-en.bin.b64.part-01",
-          "bytes_binary": 8388608,
-          "bytes_b64": 11184812,
-          "sha256_binary": "eae9ae08fd505bc103986131fbac85559f5ba3887d2c6d23711d70ea6b92c0cd",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "ba7cd518bb8537113608dd1c05f49a3a96a3c0a1b57f3d7dda1704ad29ed6198",
           "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-en.bin.b64.part-01"
         },
         {
           "file": "primer-primary-en.bin.b64.part-02",
-          "bytes_binary": 8388608,
-          "bytes_b64": 11184812,
-          "sha256_binary": "b59a4ebe964f171a9c712e8f4e9cc91b1cc3a07efaafdeeae15c6a1a8b879c66",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "05af89ae54446f230c6c0e34189bd44c8d123fa99fec1e333a3230fa4ff1fc07",
           "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-en.bin.b64.part-02"
         },
         {
           "file": "primer-primary-en.bin.b64.part-03",
-          "bytes_binary": 8388608,
-          "bytes_b64": 11184812,
-          "sha256_binary": "35eae7af785cf16ad491e9f8ba4a3847328e106368c7dd712c18365847f6928f",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "a38ad0b6e6bed3ae5888047b8a955222a6092eb970f2827008b6a66a2b390ada",
           "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-en.bin.b64.part-03"
         },
         {
           "file": "primer-primary-en.bin.b64.part-04",
-          "bytes_binary": 3696336,
-          "bytes_b64": 4928448,
-          "sha256_binary": "4c146c7558df5268ec9abbbc34d357d07728619a10f0aac5c1dd7b53c3879ef4",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "653eccb08b4fada1af9af59e6e2d415493b1e9413c302c688cfd132c3e2806f8",
           "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-en.bin.b64.part-04"
+        },
+        {
+          "file": "primer-primary-en.bin.b64.part-05",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "fedc4734fc88e6103f0b4bd86d263692d566422abb0757f978762a55592e2920",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-en.bin.b64.part-05"
+        },
+        {
+          "file": "primer-primary-en.bin.b64.part-06",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "deacf194496b640727fc939b46cb62390a73626e5e71e1bbc0c497a8b001c0fc",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-en.bin.b64.part-06"
+        },
+        {
+          "file": "primer-primary-en.bin.b64.part-07",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "bd2f7529b2a755187a5728e91e3f40242dd7106ee76fe526e5c35795fd38b610",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-en.bin.b64.part-07"
+        },
+        {
+          "file": "primer-primary-en.bin.b64.part-08",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "40c37a1c0dc04a8271b4fa5a78d6098a45a480891d8baa05591c3ea2124b053f",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-en.bin.b64.part-08"
+        },
+        {
+          "file": "primer-primary-en.bin.b64.part-09",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "7d708e8ffe9d07bceaf2e9ba64f922b7a8fbf5c0c2ed4955ec41b57b4a94a200",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-en.bin.b64.part-09"
+        },
+        {
+          "file": "primer-primary-en.bin.b64.part-10",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "b196f0e062d93200ed572663ecbcd044d389ef30d12c1037c1aa54af103759ae",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-en.bin.b64.part-10"
+        },
+        {
+          "file": "primer-primary-en.bin.b64.part-11",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "7ee1a1a8d4df52fa302cbb9ecd7291c6b04695d4c0116ef5a88391058572f7c7",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-en.bin.b64.part-11"
+        },
+        {
+          "file": "primer-primary-en.bin.b64.part-12",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "cc659b9242475a126e17ff2e0a0e886c2b6aa514f523dcfd2d4b926cd3d9e1d1",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-en.bin.b64.part-12"
+        },
+        {
+          "file": "primer-primary-en.bin.b64.part-13",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "657c5509e58c1cd26ac3e2a136850fe381fa478c55e65a98fa22d70755c3b5b0",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-en.bin.b64.part-13"
+        },
+        {
+          "file": "primer-primary-en.bin.b64.part-14",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "62d944578f0a659689386eb195559c2df36a0c7333a9637164c11cc14b31ae18",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-en.bin.b64.part-14"
+        },
+        {
+          "file": "primer-primary-en.bin.b64.part-15",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "69ae47517ca631bd0490fbf8e44c5ce7fa1c7e71bfbc28b9ff0d25bd50f642c6",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-en.bin.b64.part-15"
+        },
+        {
+          "file": "primer-primary-en.bin.b64.part-16",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "2c4748555baa4650e9e778276a8687a4f2c880b2eaafb9d472f50372922ca415",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-en.bin.b64.part-16"
+        },
+        {
+          "file": "primer-primary-en.bin.b64.part-17",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "d51a88c346d06f8dd15af7da7fa1526236ff6f24b967fd0cb7520d57504b4757",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-en.bin.b64.part-17"
+        },
+        {
+          "file": "primer-primary-en.bin.b64.part-18",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "4c256331bd37f40a2ff917cab65a70c33f5bf591167bbd03e9f52e23ca3b4f24",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-en.bin.b64.part-18"
+        },
+        {
+          "file": "primer-primary-en.bin.b64.part-19",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "ad98b2955ac2e212590396f52ebce2b7482827194754d6dc300eb4d0c24f770a",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-en.bin.b64.part-19"
+        },
+        {
+          "file": "primer-primary-en.bin.b64.part-20",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "28d9ac5b32e93ea5950511c4fa7553b3a602e1e9f51797daa8e0e38bab26fc9c",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-en.bin.b64.part-20"
+        },
+        {
+          "file": "primer-primary-en.bin.b64.part-21",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "9dec827be833fd5cfc81b0fcdf9b4ecd2df778683e61b411704d0511ebd41f58",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-en.bin.b64.part-21"
+        },
+        {
+          "file": "primer-primary-en.bin.b64.part-22",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "c0152e9deeeebb4cf410099b3de81606427b196718c2ab55255a14c640207828",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-en.bin.b64.part-22"
+        },
+        {
+          "file": "primer-primary-en.bin.b64.part-23",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "8f257652dab77e46caf227deee5f4e9c452f5d117b51db714eca6dc7e5832c4d",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-en.bin.b64.part-23"
+        },
+        {
+          "file": "primer-primary-en.bin.b64.part-24",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "ecb80e52d97f433f31e8ec441ccafbbb4cb57ac4c56a4cc5d4db3bf2b1d96a2a",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-en.bin.b64.part-24"
+        },
+        {
+          "file": "primer-primary-en.bin.b64.part-25",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "86ace4945669b7775481f2805ce69350ef312e01863e5e8de68681d7731a6171",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-en.bin.b64.part-25"
+        },
+        {
+          "file": "primer-primary-en.bin.b64.part-26",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "31cd6e1cdf984d49cf2dfba48bd02b5b114890ca71b4b4b204321dc5ce6a2b89",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-en.bin.b64.part-26"
+        },
+        {
+          "file": "primer-primary-en.bin.b64.part-27",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "a770907c9c5899078098448de9240b0343b21cb5fbfb7008d7cecd636178d1eb",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-en.bin.b64.part-27"
+        },
+        {
+          "file": "primer-primary-en.bin.b64.part-28",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "4cd303e4078b4870ed0e0d612129c3ffe5d3905d4dc952e93af15b3c79c69cb5",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-en.bin.b64.part-28"
+        },
+        {
+          "file": "primer-primary-en.bin.b64.part-29",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "86b587998a6b4129cac08a833cded7189f8ce8c7a0676634577444ef9c2e8872",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-en.bin.b64.part-29"
+        },
+        {
+          "file": "primer-primary-en.bin.b64.part-30",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "71960e40528a92694f14bab7ff38cb79a89a2f6565e0cac0d6459833d2f6dbac",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-en.bin.b64.part-30"
+        },
+        {
+          "file": "primer-primary-en.bin.b64.part-31",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "1529b62645bc5775ec9ecd5a69ecc34e43c6ad881951dc28a78febec50a0f4ee",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-en.bin.b64.part-31"
+        },
+        {
+          "file": "primer-primary-en.bin.b64.part-32",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "5d1758e37e94f53e90b912ce8c298b123a52dea9e543e1cb085eb8f8d36e317c",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-en.bin.b64.part-32"
+        },
+        {
+          "file": "primer-primary-en.bin.b64.part-33",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "c02802cc7ec641ec6913147b63ba836d0e425ad5a91ac0a982c6f903d766d90d",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-en.bin.b64.part-33"
+        },
+        {
+          "file": "primer-primary-en.bin.b64.part-34",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "230a11202869b29620a3ac86de929d3d07283295a0f50a299bf50e1453fcb751",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-en.bin.b64.part-34"
+        },
+        {
+          "file": "primer-primary-en.bin.b64.part-35",
+          "bytes_binary": 550608,
+          "bytes_b64": 734144,
+          "sha256_binary": "ddfba2e5d0fc2cf6e65aef3e1de74d05ba4597f09517b298af82ac4985b3429a",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-en.bin.b64.part-35"
         }
       ],
       "index_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-en.index.json"
@@ -82,45 +299,297 @@
       "shards": [
         {
           "file": "primer-primary-zh.bin.b64.part-00",
-          "bytes_binary": 8388608,
-          "bytes_b64": 11184812,
-          "sha256_binary": "2bc1a507d1abe24bed4e3c88860ed24a0bb8b9a5c002e595b6871199225f2f93",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "227053f11d4125f7c9cd7e40a44905d5b460d4d54112a6606a09ec32d355ae8e",
           "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-zh.bin.b64.part-00"
         },
         {
           "file": "primer-primary-zh.bin.b64.part-01",
-          "bytes_binary": 8388608,
-          "bytes_b64": 11184812,
-          "sha256_binary": "bc09cc87f228ca0ea67561da0018ecd4a4254483c60f2e79f2f2af6c5b64b2fa",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "09acf691025a8918443e91192509401a1d0159ee2179a58880058c0cb7b1fa41",
           "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-zh.bin.b64.part-01"
         },
         {
           "file": "primer-primary-zh.bin.b64.part-02",
-          "bytes_binary": 8388608,
-          "bytes_b64": 11184812,
-          "sha256_binary": "e6b9d33e6133acdc47e60ca607c9299ba5f5efacdf375436ce27966314724981",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "07f916a68e9fe8011826b087da2a49f03e532af7d3bcff2a5f3e4d7ce35dbcc4",
           "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-zh.bin.b64.part-02"
         },
         {
           "file": "primer-primary-zh.bin.b64.part-03",
-          "bytes_binary": 8388608,
-          "bytes_b64": 11184812,
-          "sha256_binary": "897e061d8d40776b5c3b9b5dbfe1d8e278dda4eebe760d4cff9fe6598ca7493e",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "37b763b9b3df667e65b64e8432d174ede3849182639466cfde282f5e1ced5313",
           "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-zh.bin.b64.part-03"
         },
         {
           "file": "primer-primary-zh.bin.b64.part-04",
-          "bytes_binary": 8388608,
-          "bytes_b64": 11184812,
-          "sha256_binary": "05c36f8eeb60ac52521800d5896c7bd963406b57b9a7bffc4f8d6108ec0237d2",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "64ab738008322c23496df6a1b586cc86194c8f66281704c1c5e3d45467c9e970",
           "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-zh.bin.b64.part-04"
         },
         {
           "file": "primer-primary-zh.bin.b64.part-05",
-          "bytes_binary": 1771532,
-          "bytes_b64": 2362044,
-          "sha256_binary": "999ec00e89563068bbd72a26c277ddf058feedc14ba567b3a87c05c6f5d36e51",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "81db993028562c2fd024ae3df51dd230227bd73859deeb05f72d92ea81bdf6ba",
           "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-zh.bin.b64.part-05"
+        },
+        {
+          "file": "primer-primary-zh.bin.b64.part-06",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "752bbac78635cb1cb45a3cf18dfd8a0464d95e4a23ecff86c7d3439083abe34c",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-zh.bin.b64.part-06"
+        },
+        {
+          "file": "primer-primary-zh.bin.b64.part-07",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "518fa30d7634964247dd35676e4c02674670e40b8477c068fd578ec2fa3017fd",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-zh.bin.b64.part-07"
+        },
+        {
+          "file": "primer-primary-zh.bin.b64.part-08",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "dbb96a6f281cdd1921c4518cde2ec4e185a6833f2fba1a685d1b9c4d5305c4da",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-zh.bin.b64.part-08"
+        },
+        {
+          "file": "primer-primary-zh.bin.b64.part-09",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "15985bdb01fae156ed09f3d68120f37eaf87d8de89e4f99b805cee9e22e7425a",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-zh.bin.b64.part-09"
+        },
+        {
+          "file": "primer-primary-zh.bin.b64.part-10",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "dbc2640bdf45c6a67442720e625a250e72a8fc7f82828a6879c05e8db2427855",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-zh.bin.b64.part-10"
+        },
+        {
+          "file": "primer-primary-zh.bin.b64.part-11",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "595c9a0ae746397b9af79e332c4bd78f57305223495022b08b94ee4dbe821b7b",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-zh.bin.b64.part-11"
+        },
+        {
+          "file": "primer-primary-zh.bin.b64.part-12",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "c67283641b68204266c109b1c6d8ee3ecd3ff7eef1242bfe9c035458054b915a",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-zh.bin.b64.part-12"
+        },
+        {
+          "file": "primer-primary-zh.bin.b64.part-13",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "02e0ae8b2193499a7d4d03af527cb66812161720af614891042584a91c72833f",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-zh.bin.b64.part-13"
+        },
+        {
+          "file": "primer-primary-zh.bin.b64.part-14",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "062e5f3d9f7f92fb949efafe13b3e753c89e353acc0bde656a118e0545dcda0a",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-zh.bin.b64.part-14"
+        },
+        {
+          "file": "primer-primary-zh.bin.b64.part-15",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "1407dbd25de44271c189f3db579f9957332034dc77f437494540cf4670d8da85",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-zh.bin.b64.part-15"
+        },
+        {
+          "file": "primer-primary-zh.bin.b64.part-16",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "ba2fedd5acd3e2de6a9109d8815a0c672bd44088a29e7b73ddf4b1c1c62e572c",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-zh.bin.b64.part-16"
+        },
+        {
+          "file": "primer-primary-zh.bin.b64.part-17",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "b53a4df655e27423092ff8926266d0e475381bc74f8a67a205c8fba0bbaae985",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-zh.bin.b64.part-17"
+        },
+        {
+          "file": "primer-primary-zh.bin.b64.part-18",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "17aea5424c4850de2ca7aee6ff7d0b1d8580d96d296871aec75b23cc080caa25",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-zh.bin.b64.part-18"
+        },
+        {
+          "file": "primer-primary-zh.bin.b64.part-19",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "4c72b339bbe56d8f0937f292ae14ba030ce6ded75ccd34dd0fccabc4a5540e8b",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-zh.bin.b64.part-19"
+        },
+        {
+          "file": "primer-primary-zh.bin.b64.part-20",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "d1a545ccad4b8c6350a0922b07770e7d6475eb5bff4d5471c4d28a18acfbe259",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-zh.bin.b64.part-20"
+        },
+        {
+          "file": "primer-primary-zh.bin.b64.part-21",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "4e6fa15170bad7d045bee6e32090fbfff4a82974744c7d7e8bf534d85d825dee",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-zh.bin.b64.part-21"
+        },
+        {
+          "file": "primer-primary-zh.bin.b64.part-22",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "caa705c4f094e2c3e8ddf1f1954ff384c4e66adc78fe12ce06296aad4f4d70cb",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-zh.bin.b64.part-22"
+        },
+        {
+          "file": "primer-primary-zh.bin.b64.part-23",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "804fbfe7d971f0261df8b8f79d9cfa015c1d6af4548fcccb7752179a88596942",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-zh.bin.b64.part-23"
+        },
+        {
+          "file": "primer-primary-zh.bin.b64.part-24",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "6df683a4aac52afc7ebddc475068a41588a12bce30c49d914851b6c9effbfe13",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-zh.bin.b64.part-24"
+        },
+        {
+          "file": "primer-primary-zh.bin.b64.part-25",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "55f2c5901932419d0b8f6029a6c4e8653d8e3179196647ab88eaff433bc81b16",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-zh.bin.b64.part-25"
+        },
+        {
+          "file": "primer-primary-zh.bin.b64.part-26",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "28ac1704f0e718535dddf0df9dfc32db09aacebf5e66c35b703a7adb8a5fdd07",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-zh.bin.b64.part-26"
+        },
+        {
+          "file": "primer-primary-zh.bin.b64.part-27",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "ebc4d6149614260cdadfab6002ee54d2d917fd750e88dc28ee9433e3e92c6605",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-zh.bin.b64.part-27"
+        },
+        {
+          "file": "primer-primary-zh.bin.b64.part-28",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "35361278f79b5357589b7f79da1195c4a84f026074821b1aefe66ff8a991bab0",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-zh.bin.b64.part-28"
+        },
+        {
+          "file": "primer-primary-zh.bin.b64.part-29",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "1ec9f47ce141fff734ac28c1ec0fa2dd4709f82e75fe60eedd23a55efe92c860",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-zh.bin.b64.part-29"
+        },
+        {
+          "file": "primer-primary-zh.bin.b64.part-30",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "5b67839c6ea23a49a8754d9a2f4db45e98fa66fdcdc0c918d763701445a82c05",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-zh.bin.b64.part-30"
+        },
+        {
+          "file": "primer-primary-zh.bin.b64.part-31",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "8cf056acb47186acdee9dc2e4a831f569aecb29d9f951f06b73cbafa2e99d5c4",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-zh.bin.b64.part-31"
+        },
+        {
+          "file": "primer-primary-zh.bin.b64.part-32",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "9dddc44a7cb74ca5afdd2f89a26e85422c76f40ae1a114e7eebafc521eafc6b8",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-zh.bin.b64.part-32"
+        },
+        {
+          "file": "primer-primary-zh.bin.b64.part-33",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "e95c4a731f9135b9266b76905adb5d67f1f59086d2898d128d016ea5fe04e928",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-zh.bin.b64.part-33"
+        },
+        {
+          "file": "primer-primary-zh.bin.b64.part-34",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "05761d3e15a8e6f8643547bd0da93e400aa25d55bcd1410d949450c687335e5d",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-zh.bin.b64.part-34"
+        },
+        {
+          "file": "primer-primary-zh.bin.b64.part-35",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "b22eb86d9f64fa90e397ce9c524c9b9f011bb2c49b3a5c168446e587de45738d",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-zh.bin.b64.part-35"
+        },
+        {
+          "file": "primer-primary-zh.bin.b64.part-36",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "5ab21f5cba8e12777dd46426de55a23fdd8b462260bc170f3b79e39e5f295ecc",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-zh.bin.b64.part-36"
+        },
+        {
+          "file": "primer-primary-zh.bin.b64.part-37",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "12a49bdf98087ef3736cc98ec7da2ab3da2071637e3c236c8c422053973b98de",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-zh.bin.b64.part-37"
+        },
+        {
+          "file": "primer-primary-zh.bin.b64.part-38",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "412e0d311c6d1592867bf61132384be7b25f056f1834dd4f6da5faaaaedb7a85",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-zh.bin.b64.part-38"
+        },
+        {
+          "file": "primer-primary-zh.bin.b64.part-39",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "adfe56084c44a207f74bcd450eb63c2bfe2feac08e47adc924515a4c79b673af",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-zh.bin.b64.part-39"
+        },
+        {
+          "file": "primer-primary-zh.bin.b64.part-40",
+          "bytes_binary": 1048576,
+          "bytes_b64": 1398104,
+          "sha256_binary": "07dd6a86a272228d8c7df233764aa2b98d194f65fb146b70ba9f32330dd07bfd",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-zh.bin.b64.part-40"
+        },
+        {
+          "file": "primer-primary-zh.bin.b64.part-41",
+          "bytes_binary": 722956,
+          "bytes_b64": 963944,
+          "sha256_binary": "0701a3dade29e157e4e4e32e4f46921377d1f212f7f43b0fce3747d6fb4f3414",
+          "download_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-zh.bin.b64.part-41"
         }
       ],
       "index_url": "https://raw.githubusercontent.com/ChangJiajia11/english-audio-packs/main/primer-primary-zh.index.json"
